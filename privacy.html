@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>task-bot: политика конфиденциальности</title>
+<style>body{font-family:system-ui,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1rem;line-height:1.5}</style>
+</head>
+<body>
+<h1>Политика конфиденциальности</h1>
+<p>task-bot — личный Telegram-бот. Им пользуется только его владелец; сообщения других людей бот не обрабатывает.</p>
+
+<h2>Доступ к Google</h2>
+<p>Бот запрашивает доступ к Google Tasks и событиям Google Calendar и использует его только для того, чтобы
+создавать задачи и события, подтверждённые владельцем. Существующие задачи и события он не читает,
+не изменяет и не удаляет.</p>
+
+<h2>Какие данные обрабатываются</h2>
+<ul>
+<li>Сообщения и скриншоты приходят через Telegram.</li>
+<li>Текст и скриншоты, а также список тегов передаются в Claude API (Anthropic), чтобы распознать задачу.</li>
+<li>Голосовые распознаются на компьютере или сервере бота; сам звук в другие сервисы не передаётся,
+распознанный текст передаётся в Claude API.</li>
+<li>Подтверждённые задачи передаются в Google.</li>
+</ul>
+
+<h2>Хранение и удаление</h2>
+<p>На компьютере или сервере владельца хранятся черновики задач, теги, настройки и ключ доступа к Google.
+Скриншоты и звук бот на диск не сохраняет. Данные хранятся, пока владелец их не удалит. Доступ к Google можно
+отозвать в любой момент на странице
+<a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+<p>Данные не продаются, не используются для рекламы и не передаются никому, кроме названных выше сервисов.
+Использование данных, полученных из Google API, соответствует
+<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+включая требования Limited Use.</p>
+
+<h2 lang="en">English summary</h2>
+<p lang="en">task-bot is used by its owner only. It asks for access to Google Tasks and Google Calendar events solely
+to create the items the owner confirms; it does not read, change or delete existing ones. Text and screenshots are
+sent to the Claude API (Anthropic) to recognise tasks; voice audio is transcribed on the bot's own machine. Drafts,
+tags, settings and the Google access token are stored on the owner's computer or server until the owner deletes them.
+Data is not sold or used for advertising. Use of information received from Google APIs adheres to the Google API
+Services User Data Policy, including the Limited Use requirements.</p>
+
+<p><a href="index.html">На главную</a></p>
+</body>
+</html>
