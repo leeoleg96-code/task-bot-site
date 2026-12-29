@@ -11,9 +11,10 @@
 <p>task-bot — личный Telegram-бот. Им пользуется только его владелец; сообщения других людей бот не обрабатывает.</p>
 
 <h2>Доступ к Google</h2>
-<p>Бот запрашивает доступ к Google Tasks и событиям Google Calendar и использует его только для того, чтобы
-создавать задачи и события, подтверждённые владельцем. Существующие задачи и события он не читает,
-не изменяет и не удаляет.</p>
+<p>Бот запрашивает доступ к Google Tasks и событиям Google Calendar и использует его для того, чтобы создавать
+задачи и события, подтверждённые владельцем, а по его просьбе изменять и удалять то, что создал сам. Он читает
+названия списков задач, чтобы положить задачу в нужный, и может создать новый список. Содержимое задач и событий,
+созданных не им, бот не читает, не изменяет и не удаляет.</p>
 
 <h2>Какие данные обрабатываются</h2>
 <ul>
@@ -36,7 +37,8 @@
 
 <h2 lang="en">English summary</h2>
 <p lang="en">task-bot is used by its owner only. It asks for access to Google Tasks and Google Calendar events solely
-to create the items the owner confirms; it does not read, change or delete existing ones. Text and screenshots are
+to create the items the owner confirms and, at the owner's request, to change or delete items it created itself.
+It reads task list names to choose a list and may create lists; it does not read, change or delete other items. Text and screenshots are
 sent to the Claude API (Anthropic) to recognise tasks; voice audio is transcribed on the bot's own machine. Drafts,
 tags, settings and the Google access token are stored on the owner's computer or server until the owner deletes them.
 Data is not sold or used for advertising. Use of information received from Google APIs adheres to the Google API
