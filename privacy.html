@@ -13,8 +13,9 @@
 <h2>Доступ к Google</h2>
 <p>Бот запрашивает доступ к Google Tasks и событиям Google Calendar и использует его для того, чтобы создавать
 задачи и события, подтверждённые владельцем, а по его просьбе изменять и удалять то, что создал сам. Он читает
-названия списков задач, чтобы положить задачу в нужный, и может создать новый список. Содержимое задач и событий,
-созданных не им, бот не читает, не изменяет и не удаляет.</p>
+списки задач, задачи и события основного календаря, чтобы по просьбе владельца составлять планы и отчёты и
+предупреждать о пересечениях, и может создать новый список задач. То, что создано не им, бот не изменяет и не удаляет.
+Прочитанное для планов и отчётов не передаётся в Claude API и не сохраняется на диск.</p>
 
 <h2>Какие данные обрабатываются</h2>
 <ul>
@@ -38,7 +39,9 @@
 <h2 lang="en">English summary</h2>
 <p lang="en">task-bot is used by its owner only. It asks for access to Google Tasks and Google Calendar events solely
 to create the items the owner confirms and, at the owner's request, to change or delete items it created itself.
-It reads task list names to choose a list and may create lists; it does not read, change or delete other items. Text and screenshots are
+It reads tasks and primary-calendar events to build plans and reports for the owner and to warn about overlaps, and
+may create task lists; it does not change or delete items it did not create. Data read this way is not sent to the
+Claude API and is not stored. Text and screenshots are
 sent to the Claude API (Anthropic) to recognise tasks; voice audio is transcribed on the bot's own machine. Drafts,
 tags, settings and the Google access token are stored on the owner's computer or server until the owner deletes them.
 Data is not sold or used for advertising. Use of information received from Google APIs adheres to the Google API
